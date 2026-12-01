@@ -17,6 +17,8 @@ class Blog extends Model
         'ringkasan',
     ];
 
+    protected $with = ['about'];
+
     public function about()
     {
         return $this->belongsTo(About::class);
